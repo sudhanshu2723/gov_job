@@ -1,12 +1,79 @@
 {
  "source": "https://sarkariresult.com.cm/",
  "source_note": "Unofficial aggregator; self-declared as not associated with government websites. Treat every row as an unverified lead.",
- "fetched_at": "2026-12-23T08:19:54",
- "scraped_today": 143,
- "new_today": 2,
- "total_tracked": 507,
- "runs": 104,
+ "fetched_at": "2026-12-24T08:17:57",
+ "scraped_today": 140,
+ "new_today": 5,
+ "total_tracked": 512,
+ "runs": 105,
  "listings": [
+  {
+   "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+   "url": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
+   "sections": [
+    "Latest Jobs"
+   ],
+   "vacancies": 6473,
+   "tags": [
+    "railway"
+   ],
+   "sub_graduate": false,
+   "is_job": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "title": "Allahabad High Court UPHJS Online Form 2027",
+   "url": "https://sarkariresult.com.cm/allahabad-high-court-uphjs-2027/",
+   "sections": [
+    "Latest Jobs"
+   ],
+   "vacancies": null,
+   "tags": [],
+   "sub_graduate": false,
+   "is_job": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "title": "UP Ballia ECCE Educator Online Form 2026",
+   "url": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
+   "sections": [
+    "Outsourcing Jobs"
+   ],
+   "vacancies": null,
+   "tags": [],
+   "sub_graduate": false,
+   "is_job": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "title": "UP Balrampur ECCE Educator Online Form 2026",
+   "url": "https://sarkariresult.com.cm/up-balrampur-ecce-educator-2026/",
+   "sections": [
+    "Outsourcing Jobs"
+   ],
+   "vacancies": null,
+   "tags": [],
+   "sub_graduate": false,
+   "is_job": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "title": "UP Saharanpur ECCE Educator Online Form 2026",
+   "url": "https://sarkariresult.com.cm/up-saharanpur-ecce-educator-2026/",
+   "sections": [
+    "Outsourcing Jobs"
+   ],
+   "vacancies": null,
+   "tags": [],
+   "sub_graduate": false,
+   "is_job": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
   {
    "title": "MPPSC SFSE Mains Result 2026 – Out",
    "url": "https://sarkariresult.com.cm/mppsc-pre-2026/",
@@ -18,7 +85,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "CRPF Paramedical Staff Online Form 2027",
@@ -33,7 +100,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NABARD Assistant Manager Grade-A Online Form 2026",
@@ -49,7 +116,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NTA CUET PG Online Form 2027",
@@ -62,7 +129,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Railway RRB Group D Online Form 2027 (35,600 Posts)",
@@ -78,7 +145,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP RTE Online Form 2027",
@@ -91,7 +158,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSC Engineering Services Final Result 2026",
@@ -121,7 +188,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "HTET Online Form 2027 – Last Date Today",
@@ -163,7 +230,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Bank of Maharashtra Generalist Officer Online Form 2026",
@@ -179,7 +246,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RRC ER Apprentice Online Form 2026 (3304 Posts)",
@@ -192,7 +259,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Coast Guard AC 01/2027 Batch Final Result",
@@ -222,7 +289,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NCL Assistant Foreman Answer Key 2026 – Out",
@@ -237,7 +304,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "CM Kamal Yojana 2026",
@@ -252,7 +319,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form",
@@ -267,7 +334,7 @@
    "sub_graduate": true,
    "is_job": true,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RPSC AAE Merit List with Marks 2026",
@@ -297,7 +364,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Police Constable Online Form 2026 (2954 Posts)",
@@ -311,7 +378,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RSSB REET Upper Teacher Final Result 2026",
@@ -399,7 +466,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Coast Guard AC 01/2028 Batch Online Form",
@@ -414,7 +481,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Police SI Online Form 2026 (1668 Posts)",
@@ -428,7 +495,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "CRPF Constable Tradesman PET / PST Admit Card 2026",
@@ -495,7 +562,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Unnao ECCE Educator Online Form 2026",
@@ -508,7 +575,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Mahoba ECCE Educator Online Form 2026",
@@ -521,7 +588,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Sant Ravidas Nagar ECCE Educator Online Form 2026",
@@ -534,7 +601,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "CCL Central Coalfields Apprentice Online Form 2026 – Last Date Today",
@@ -640,7 +707,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSSSC Revised Exam Calendar 2026",
@@ -656,7 +723,7 @@
    "last_seen": "2026-12-01"
   },
   {
-   "title": "RBI Bank Officer Grade-A Online Form 2026",
+   "title": "RBI Bank Officer Grade-A Online Form 2026 – Last Date Today",
    "url": "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/",
    "sections": [
     "Latest Jobs"
@@ -669,14 +736,13 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Polytechnic JEECUP 2027 Online Form",
    "url": "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027/",
    "sections": [
     "Featured",
-    "Latest Jobs",
     "Admission"
    ],
    "vacancies": null,
@@ -684,10 +750,10 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
-   "title": "Bihar BSEB DElEd 2027 Online Form – Last Date Today",
+   "title": "Bihar BSEB DElEd 2027 Online Form – Date Extend",
    "url": "https://sarkariresult.com.cm/bseb-deled-2027/",
    "sections": [
     "Latest Jobs",
@@ -698,7 +764,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "BPSC AGEQD Online Form 2026 – Start",
@@ -711,7 +777,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "SBI SCO Rajbhasha Adhikari Online Form 2026 – Date Extend",
@@ -726,7 +792,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UKSSSC Draughtsman & Other Post Online Form 2026",
@@ -778,7 +844,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Varanasi ECCE Educator Online Form 2026",
@@ -791,7 +857,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Army Agniveer CEE Final Result 2026 – Out",
@@ -819,7 +885,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPPSC Pre Answer Key 2026 – Out",
@@ -875,7 +941,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "BPSC AEDO Online Form 2026",
@@ -948,7 +1014,7 @@
    "last_seen": "2026-12-08"
   },
   {
-   "title": "UPSC CDS-I Online Form 2027 – Date Extend",
+   "title": "UPSC CDS-I Online Form 2027 – Last Date Today",
    "url": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
    "sections": [
     "Latest Jobs"
@@ -960,7 +1026,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Coconut Development Board Various Post Online Form 2026 – Last Date Today",
@@ -1002,7 +1068,7 @@
    "last_seen": "2026-12-23"
   },
   {
-   "title": "UPSC NDA / NA-I Online Form 2027 – Date Extend",
+   "title": "UPSC NDA / NA-I Online Form 2027 – Last Date Today",
    "url": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
    "sections": [
     "Latest Jobs"
@@ -1012,7 +1078,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NTA CMAT 2027 Online Form – Last Date Today",
@@ -1025,7 +1091,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "BPSC Exam Calendar 2026-27",
@@ -1053,7 +1119,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "SBI Specialist Officer SCO Online Form 2026 – Last Date Today",
@@ -1082,7 +1148,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPPSC Civil Judge PCS J Online Form 2026 – Last Date Today",
@@ -1110,26 +1176,28 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
-   "title": "UPSSSC Vidhan Bhawan Guard / Fire Guard Admit Card 2026",
+   "title": "UPSSSC Vidhan Bhawan Guard / Fire Guard Answer Key 2026",
    "url": "https://sarkariresult.com.cm/upsssc-vidhan-bhawan-guard-fire-guard-2026/",
    "sections": [
-    "Admit Cards"
+    "Results",
+    "Answer Key"
    ],
    "vacancies": null,
    "tags": [],
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-24"
   },
   {
-   "title": "UPSSSC Auditor / Assistant Accountant Admit Card 2026",
+   "title": "UPSSSC Auditor / Assistant Accountant Answer Key 2026",
    "url": "https://sarkariresult.com.cm/upsssc-auditor-assistant-accountant-2026/",
    "sections": [
-    "Admit Cards"
+    "Results",
+    "Answer Key"
    ],
    "vacancies": null,
    "tags": [
@@ -1138,7 +1206,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NTPC NGEL Engineer and Executive Post Admit Card 2026",
@@ -1157,7 +1225,7 @@
    "last_seen": "2026-11-25"
   },
   {
-   "title": "UPTET Exam 2027 Online Form – Last Date Today",
+   "title": "UPTET Exam 2027 Online Form – Date Extend",
    "url": "https://sarkariresult.com.cm/uptet-2027-feb-exam/",
    "sections": [
     "Featured",
@@ -1168,7 +1236,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Haryana HTET Admit Card 2026",
@@ -1181,7 +1249,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RSSB CET 12th Level Answer Key 2026",
@@ -1196,7 +1264,7 @@
    "sub_graduate": true,
    "is_job": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UKSSSC Constable Various Post Online Form 2026",
@@ -1239,7 +1307,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Exim Bank Management Trainee, Manager Online Form 2026 – Date Extend",
@@ -1414,17 +1482,17 @@
    "last_seen": "2026-11-15"
   },
   {
-   "title": "Allahabad HC Private Secretary Gr-I Result 2026 – Out",
+   "title": "Allahabad HC Private Secretary Gr-I Stage-II Exam City Details 2026 – Out",
    "url": "https://sarkariresult.com.cm/allahabad-hc-private-secretary-gr-i-2026/",
    "sections": [
-    "Results"
+    "Admit Cards"
    ],
    "vacancies": null,
    "tags": [],
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UKPSC Lower PCS Pre Admit Card 2026",
@@ -1439,7 +1507,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Bulandshahar ECCE Educator Online Form 2026",
@@ -1452,7 +1520,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSC NDA / NA-I Final Result With Marks 2026",
@@ -1564,7 +1632,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Bank Apprentice Online Form 2026 – Last Date Today",
@@ -1648,7 +1716,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Bank Specialist Officer SO Result 2026",
@@ -1772,7 +1840,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Bihar Board Class 10th / 12th Model Question Paper 2027",
@@ -1785,7 +1853,7 @@
    "sub_graduate": true,
    "is_job": false,
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSC EPFO Interview Schedule 2026",
@@ -1880,7 +1948,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Kasganj ECCE Educator Online Form 2026",
@@ -2030,7 +2098,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Bank of Baroda SO Admit Card 2026",
@@ -2059,7 +2127,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPPSC RO / ARO Online Form 2026",
@@ -2153,7 +2221,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Rampur ECCE Educator Online Form 2026",
@@ -2179,7 +2247,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPPSC Lecturer 2023 Exam City Details",
@@ -2233,7 +2301,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "MPPSC ADPO Result 2026",
@@ -2246,7 +2314,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "BHEL Artisan Various Trade Post Answer Key 2026",
@@ -2259,7 +2327,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Railway RRB Isolated Categories Exam Date 2026",
@@ -2274,7 +2342,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "ISRO SDSC SHAR Various Post Exam Date 2026",
@@ -2287,7 +2355,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Supreme Court SCI Court Master Answer Key 2026",
@@ -2333,18 +2401,17 @@
    "last_seen": "2026-12-19"
   },
   {
-   "title": "UPSSSC Inter (12th) Level Correction / Edit Form 2026 (1784 Posts) – Last Date Today",
+   "title": "UPSSSC Inter (12th) Level Exam Date 2026",
    "url": "https://sarkariresult.com.cm/upsssc-inter-12th-level-2026/",
    "sections": [
-    "Latest Jobs",
-    "10th/ITI Jobs"
+    "Admit Cards"
    ],
-   "vacancies": 1784,
+   "vacancies": null,
    "tags": [],
    "sub_graduate": true,
-   "is_job": true,
+   "is_job": false,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSC Geo Scientist Marks 2026",
@@ -2362,7 +2429,7 @@
    "last_seen": "2026-11-18"
   },
   {
-   "title": "UPSC Principal, Vice Principal Exam Date 2026",
+   "title": "UPSC Principal, Vice Principal Exam Time Table 2026",
    "url": "https://sarkariresult.com.cm/upsc-principal-2026/",
    "sections": [
     "Admit Cards"
@@ -2372,7 +2439,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-10-27"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "SIB Junior Officer (Operations) Online Form 2026 – Last Date Today",
@@ -2415,7 +2482,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Hapur ECCE Educator Online Form 2026",
@@ -2454,7 +2521,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "IBPS SO XVI Mains Score Card 2026",
@@ -2496,7 +2563,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "SSB HC (Ministerial) 2020 DV Admit Card",
@@ -2570,10 +2637,10 @@
    "last_seen": "2026-10-25"
   },
   {
-   "title": "Supreme Court SCI Court Assistant Admit Card 2026",
+   "title": "Supreme Court SCI Court Assistant Answer Key 2026 – Out",
    "url": "https://sarkariresult.com.cm/supreme-court-assistant-2026/",
    "sections": [
-    "Admit Cards"
+    "Answer Key"
    ],
    "vacancies": null,
    "tags": [
@@ -2582,7 +2649,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Supreme Court SPA Answer Key 2026 – Out",
@@ -2677,7 +2744,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSSSC Junior Engineer JE (Electrical) Online Form 2026",
@@ -2692,7 +2759,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "DSSSB Sweeper & Chowkidar Online Form 2026",
@@ -2826,7 +2893,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Mathura ECCE Educator Online Form 2026",
@@ -2878,7 +2945,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Answer Key – Out",
@@ -2893,7 +2960,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Army TES 57th Online Form 2026 – Last Date Today",
@@ -3082,19 +3149,19 @@
    "last_seen": "2026-12-09"
   },
   {
-   "title": "UPSSSC Regional Youth Welfare Officer Online Form 2026 – Last Date Today",
+   "title": "UPSSSC Regional Youth Welfare Officer Eligibility Result 2026",
    "url": "https://sarkariresult.com.cm/upsssc-regional-youth-welfare-officer-2026/",
    "sections": [
-    "Latest Jobs"
+    "Results"
    ],
    "vacancies": null,
    "tags": [
     "graduate"
    ],
    "sub_graduate": false,
-   "is_job": true,
+   "is_job": false,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-11-06"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "DSSSB Delhi District Court Various Post Online Form 2026 – Last Date Today",
@@ -3125,17 +3192,17 @@
    "last_seen": "2026-12-21"
   },
   {
-   "title": "UPSSSC Sports Directorate Online Form 2026 – Last Date Today",
+   "title": "UPSSSC Sports Directorate Eligibility Result 2026",
    "url": "https://sarkariresult.com.cm/upsssc-sports-directorate-2026/",
    "sections": [
-    "Latest Jobs"
+    "Results"
    ],
    "vacancies": null,
    "tags": [],
    "sub_graduate": false,
-   "is_job": true,
+   "is_job": false,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-11-04"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSSSC Platoon Commander / Block Organizer Answer Key 2026",
@@ -3226,7 +3293,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "BELTRON DEO 2024 Provisional Merit List",
@@ -3242,17 +3309,17 @@
    "last_seen": "2026-10-09"
   },
   {
-   "title": "Jharkhand Teacher Eligibility Test JHTET Admit Card 2026",
+   "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out",
    "url": "https://sarkariresult.com.cm/jhtet-online-form-2026/",
    "sections": [
-    "Admit Cards"
+    "Answer Key"
    ],
    "vacancies": null,
    "tags": [],
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-12"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NIC Scientific / Technical Assistant Online Form 2026 – Last Date Today",
@@ -3311,7 +3378,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-29",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RSSB Clerk Jr-II / Junior Assistant Typing Test Admit Card 2026",
@@ -3343,7 +3410,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-29",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RSSB Exam Calendar 2026-27",
@@ -3693,7 +3760,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RRB ALP CEN 01/2026 Answer Key 2026 – Out",
@@ -3737,7 +3804,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NTPC Assistant Officer Admit Card 2026",
@@ -3766,7 +3833,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "MECL Non-Executive Online Form 2026 – Last Date Today",
@@ -3795,7 +3862,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-21",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RRB NTPC Graduate Level Final Result 2026",
@@ -3811,7 +3878,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-21",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSC Geo Scientist Exam Date 2027",
@@ -3922,7 +3989,7 @@
    "sub_graduate": true,
    "is_job": true,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "MPESB Subedar Steno, ASI Answer Key 2026",
@@ -4206,7 +4273,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-16",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RPSC SI / Platoon Commander PET Result 2026",
@@ -4325,17 +4392,18 @@
    "last_seen": "2026-12-06"
   },
   {
-   "title": "UPSSSC Veterinary Pharmacist Admit Card 2026",
+   "title": "UPSSSC Veterinary Pharmacist Answer Key 2026",
    "url": "https://sarkariresult.com.cm/upsssc-veterinary-pharmacist-2026/",
    "sections": [
-    "Admit Cards"
+    "Results",
+    "Answer Key"
    ],
    "vacancies": null,
    "tags": [],
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Army Dental Corps Online Form 2026 – Last Date Today",
@@ -4646,10 +4714,10 @@
    "last_seen": "2026-11-02"
   },
   {
-   "title": "RRB Section Controller Result 2026 – Out",
+   "title": "RRB Section Controller CBAT Exam Date 2026 – Out",
    "url": "https://sarkariresult.com.cm/rrb-section-controller-03-2026/",
    "sections": [
-    "Results"
+    "Admit Cards"
    ],
    "vacancies": null,
    "tags": [
@@ -4658,7 +4726,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Uttarakhand TET Result 2026 – Out",
@@ -4710,7 +4778,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Mathura PVT Online Form 2025 – Date Extend",
@@ -4769,7 +4837,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-11",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Indian Airforce Agniveer Vayu Intake 02/2027 Result – Out",
@@ -4782,7 +4850,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-11",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "MPPSC Assistant Town Planner Admit Card 2026",
@@ -4855,7 +4923,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-11",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UKPSC Upper PCS Pre Answer Key 2026",
@@ -4883,7 +4951,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-11",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "MPESB MP Police Constable Admit Card 2026",
@@ -4937,7 +5005,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-10",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "SBI Junior Associates Clerk Backlog Mains Result 2026",
@@ -5024,10 +5092,11 @@
    "last_seen": "2026-09-10"
   },
   {
-   "title": "UPSSSC Livestock Extension Officer Admit Card 2026",
+   "title": "UPSSSC Livestock Extension Officer Answer Key 2026",
    "url": "https://sarkariresult.com.cm/upsssc-leo-2026/",
    "sections": [
-    "Admit Cards"
+    "Results",
+    "Answer Key"
    ],
    "vacancies": null,
    "tags": [
@@ -5036,7 +5105,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-10",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPESSC UP Assistant Professor Answer Key 2026",
@@ -5138,7 +5207,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RRC SR Apprentice Online Form 2026 (4471 Posts)",
@@ -5151,7 +5220,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RRVUNL Junior Assistant Admit Card 2026",
@@ -5181,7 +5250,7 @@
    "sub_graduate": true,
    "is_job": true,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Rajasthan Safai Karmchari Correction / Edit Form 2026 – Last Date Today",
@@ -5214,7 +5283,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Bank Of Baroda LBO Admit Card 2026 – Out",
@@ -5229,7 +5298,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "India Post GDS 1st Merit List 2026",
@@ -5258,7 +5327,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSC CAPF AC PET / PST Admit Card 2026",
@@ -5672,7 +5741,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RRB NTPC 10+2 UG CBTST Admit Card 2026",
@@ -5718,17 +5787,17 @@
    "last_seen": "2026-12-08"
   },
   {
-   "title": "SSC Stenographer Answer Key 2026 – Out",
+   "title": "SSC Stenographer Result 2026 – Out",
    "url": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
    "sections": [
-    "Answer Key"
+    "Results"
    ],
    "vacancies": null,
    "tags": [],
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-11-02"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Bihar BPSC Factory Inspector Revised DV Schedule 2026",
@@ -5898,7 +5967,7 @@
    "last_seen": "2026-09-09"
   },
   {
-   "title": "CISF ASI Paramedical Staff Exam City Details 2026",
+   "title": "CISF ASI Paramedical Staff Admit Card 2026 – Out",
    "url": "https://sarkariresult.com.cm/cisf-asi-paramedical-staff-2026/",
    "sections": [
     "Admit Cards"
@@ -5910,7 +5979,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NBEMS Group A, B & C Various Post Skill Test Date 2026",
@@ -5923,7 +5992,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Union Bank Specialist Officer SO Result 2026",
@@ -5955,7 +6024,7 @@
    "last_seen": "2026-12-23"
   },
   {
-   "title": "SSC JHT 2025 Final Result – Out",
+   "title": "SSC JHT 2025 Paper-II Marks – Out",
    "url": "https://sarkariresult.com.cm/ssc-chte-2025/",
    "sections": [
     "Results"
@@ -5965,13 +6034,12 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSSSC PET Revised Answer Key 2026",
    "url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
    "sections": [
-    "Results",
     "Answer Key"
    ],
    "vacancies": null,
@@ -5979,7 +6047,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "BPSSC Bihar Police Company Commander Online Form 2026 – Last Date Today",
@@ -6023,10 +6091,11 @@
    "last_seen": "2026-11-30"
   },
   {
-   "title": "UPSSSC Computer Operator Admit Card 2026",
+   "title": "UPSSSC Computer Operator Answer Key 2026",
    "url": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/",
    "sections": [
-    "Admit Cards"
+    "Results",
+    "Answer Key"
    ],
    "vacancies": null,
    "tags": [
@@ -6035,7 +6104,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UIICL Administrative Officers AO Phase-II Admit Card 2026",
@@ -6130,7 +6199,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "MPESB Primary and Secondary Teachers MSPSTET Admit Card 2026",
@@ -6228,7 +6297,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NTA AIAPGET Result 2026 – Out",
@@ -6323,7 +6392,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Bihar BPSC APO Result 2026",
@@ -6395,7 +6464,7 @@
    "sub_graduate": true,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "NIELIT CCC Online Form, Admit Card, Result 2026",
@@ -6409,7 +6478,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Aadhar Card Download, Correction, Status 2026",
@@ -6422,7 +6491,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "PAN Card Registration, Correction & Other Service 2026",
@@ -6435,7 +6504,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Income, Cast, Residential Certificate Online Verification 2026",
@@ -6448,7 +6517,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026",
@@ -6461,7 +6530,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Voter ID Registration & Other Voter Service 2026",
@@ -6474,7 +6543,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Bihar Dakhil Kharij, Registration Online 2026",
@@ -6487,7 +6556,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Dakhil Kharij, Registration Online 2026",
@@ -6500,7 +6569,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Delhi Laxmi Yojana Form 2026",
@@ -6513,7 +6582,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Scholarship Online Form 2026-27",
@@ -6526,7 +6595,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UP Police OTR Registration 2025",
@@ -6539,7 +6608,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Allahabad University PHd Online Form 2026",
@@ -6633,17 +6702,17 @@
    "last_seen": "2026-12-23"
   },
   {
-   "title": "IIM CAT 2026 Final Answer Key – Out",
+   "title": "IIM CAT 2026 Result – Out",
    "url": "https://sarkariresult.com.cm/iim-cat-2026/",
    "sections": [
-    "Answer Key"
+    "Results"
    ],
    "vacancies": null,
    "tags": [],
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Allahabad University PGAT 2026 Online Counselling",
@@ -6682,7 +6751,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "BCECE Mop-Up Revised Counselling Schedule 2025",
@@ -6695,7 +6764,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Bihar ITI CAT Offline Mop-Up Counselling 2025",
@@ -6708,7 +6777,7 @@
    "sub_graduate": true,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Railway ICF Apprentice Result 2026",
@@ -6723,7 +6792,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RCF Kapurthala Apprentice Online Form 2026",
@@ -6736,7 +6805,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UKSSSC Group C Various Post Online Form 2026",
@@ -6749,7 +6818,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "Odisha Anganwadi Bharti Online Form 2026",
@@ -6762,7 +6831,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "MPESB Group 3 Sub Engineer & Other Post Online Form 2026",
@@ -6777,7 +6846,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "RRC ECOR Apprentice Online Form 2026",
@@ -6790,7 +6859,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "PGCIL Apprentice Online Form 2026",
@@ -6803,7 +6872,7 @@
    "sub_graduate": false,
    "is_job": true,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "UPSSSC Junior Engineer JE (Agriculture) Eligibility Result 2026",
@@ -7030,7 +7099,7 @@
    "sub_graduate": false,
    "is_job": false,
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "title": "ISRO ICRB Scientist / Engineer Answer Key 2026",
